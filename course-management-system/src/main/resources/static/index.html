@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Course Management</title>
+    <link rel="stylesheet" href="courses.css">
+    <script src="courses.js" defer></script>
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <h1>Course Management</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <p id="status" class="status" role="status"></p>
+        <div class="layout">
+            <section class="panel" aria-labelledby="form-heading">
+                <h2 id="form-heading">Add a course</h2>
+                <form id="course-form">
+                    <label for="course-title">Course title</label>
+                    <input id="course-title" name="title" maxlength="120" required>
+
+                    <label for="instructor">Instructor</label>
+                    <input id="instructor" name="instructor" maxlength="120" required>
+
+                    <label for="description">Description <span>(optional)</span></label>
+                    <textarea id="description" name="description" rows="4" maxlength="1000"></textarea>
+
+                    <div class="actions">
+                        <button id="save-course" class="primary" type="submit">Add course</button>
+                        <button id="cancel-edit" type="button" hidden>Cancel</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="panel" aria-labelledby="list-heading">
+                <div class="list-header">
+                    <h2 id="list-heading">Courses</h2>
+                    <span id="course-count" class="count" hidden></span>
+                </div>
+                <p id="empty-state" class="empty">Loading courses…</p>
+                <ul id="course-list" class="course-list" aria-label="Courses"></ul>
+            </section>
+        </div>
+    </main>
+
+    <template id="course-row">
+        <li class="course">
+            <div class="course-details">
+                <h3></h3>
+                <p class="instructor"></p>
+                <p class="description"></p>
+            </div>
+            <div class="actions">
+                <button class="edit" type="button">Edit</button>
+                <button class="delete" type="button">Delete</button>
+            </div>
+        </li>
+    </template>
+</body>
+</html>

@@ -1,10 +1,10 @@
 # Course Management System
 
-A Spring Boot REST API for creating, viewing, updating, and deleting courses. Courses are stored in memory and reset when the application stops.
+A Spring Boot app for creating, viewing, updating, and deleting courses from a browser. Courses are stored in memory and reset when the application stops.
 
 ## Run locally
 
-With Java 17 or newer and Maven 3.6.3 or newer installed, run `mvn spring-boot:run` from this folder. The API is available at `http://localhost:8080/api/courses`.
+With Java 17 or newer and Maven 3.6.3 or newer installed, run `mvn spring-boot:run` from this folder. Open [the course management page](http://localhost:8080/) in your browser. The JSON API is also available at `http://localhost:8080/api/courses`.
 
 ## Endpoints
 
